@@ -23,9 +23,6 @@ PL1_LIMIT = 130000000  # 130W
 PL2_LIMIT = 157000000  # 157W
 
 
-if not IMOK_FILE.exists():
-    raise RuntimeError("未找到 ACPI 握手文件。你是否在受支持的 Intel 平台上运行？")
-
 if not RAPL_MMIO.exists():
     raise RuntimeError(
         "未找到 RAPL MMIO power 文件夹。你是否在受支持的 Intel 平台上运行？"
